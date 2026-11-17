@@ -1,0 +1,8 @@
+# Course guidelines
+
+This repository contains basic LangGraph chatbots for an agents course. The goal is to teach students the basic mechanisms of LangGraph chatbots, both with and without a checkpointer.
+
+- Keep examples simple, clear, and focused on the mechanisms being taught.
+- Always generate chatbot code as Google Colab-compatible Jupyter notebooks (`.ipynb`). Include any setup and dependency installation needed to run the notebooks in Colab.
+- Cover chatbot state and conversation history both without a checkpointer and with a checkpointer, making the differences clear to students.
+- Always commit completed code changes and push them to the remote GitHub repository.
