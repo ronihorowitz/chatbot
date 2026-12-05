@@ -3,4 +3,4 @@ Add a Gradio web interface to my LangGraph geography chatbot (the version with a
 - Use gr.ChatInterface instead of the input/while loop.
 - In the chat function, send only the new message to graph.invoke and return the reply text.
 - Give each browser session its own thread_id (for example from request.session_hash), so different users don't share a conversation.
-- Add a title, a short description and a few example geography questions. Launch with demo.launch().
+- Add a title, a short description and a few example geography questions. Launch with demo.launch(share=False), so Colab shows the app through its own connection (the default public share link can hang in Colab).
