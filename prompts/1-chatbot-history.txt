@@ -5,6 +5,7 @@ Write a short LangGraph chatbot in Python for students, to run in Google Colab.
 - State: messages with the add_messages reducer.
 - One node, chatbot. It calls the model with [SYSTEM] + state["messages"] and returns only the reply. SYSTEM is a SystemMessage that limits the bot to geography and politely refuses other topics.
 - Graph: START -> chatbot -> END. Compile with no checkpointer.
+- Draw the graph with Mermaid: display(Image(graph.get_graph().draw_mermaid_png())), with Image and display from IPython.display.
 - Write a while loop outside the graph. Each turn:
   - read input
   - stop on "stop"
