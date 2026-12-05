@@ -26,6 +26,11 @@ the online service mermaid.ink, so that cell needs internet access (Colab has it
 Each notebook installs what it needs (`langgraph`, `langchain`, `langchain-openai`, and
 `gradio` in notebook 3).
 
+Notebook 3 launches Gradio with `demo.launch(share=False)`. In Colab, Gradio's default
+public share link (gradio.live) can make the launch cell run forever without showing the app;
+`share=False` shows it inside the notebook through Colab's own connection, with a
+"Running on" link above it that opens the app in a new tab (for you only).
+
 ## Files
 
 - `1-chatbot-history.ipynb`, `2-chatbot-checkpointer.ipynb`, `3-gradio-interface.ipynb`: the notebooks.
